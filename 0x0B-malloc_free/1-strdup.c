@@ -1,6 +1,6 @@
 #include "main.h"
 #include <stdlib.h>
-#include <sring.h>
+#include <string.h>
 char *_strdup(char *str){
 	char *c;
 	unsigned int i, len;

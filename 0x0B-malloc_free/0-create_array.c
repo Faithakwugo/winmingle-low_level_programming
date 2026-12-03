@@ -7,7 +7,7 @@ char *create_array(unsigned int size, char c){
 	if(size == 0){
 		return NULL;
 	}
-	ch = malloc(size * sizeof(*ch));
+	ch = malloc(size * sizeof(*ch) + 1);
 	if(ch == NULL){
 		return NULL;
 	}
