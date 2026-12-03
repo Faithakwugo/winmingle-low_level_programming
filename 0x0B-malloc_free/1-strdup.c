@@ -1,7 +1,7 @@
 #include "main.h"
 #include <stdlib.h>
 char *_strdup(char *str){
-	char *c;
+	char *i
 	unsigned int i, len;
 	if(str == NULL){
 		return NULL;
