@@ -1,7 +1,8 @@
 #include "main.h"
 #include <stdlib.h>
+#include <sring.h>
 char *_strdup(char *str){
-	char *i
+	char *c;
 	unsigned int i, len;
 	if(str == NULL){
 		return NULL;

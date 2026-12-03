@@ -1,6 +1,6 @@
 #include "main.h"
 #include <stdlib.h>
-
+/*** Allocates memory ***/
 char *create_array(unsigned int size, char c){
 	unsigned int i;
 	char *ch;
@@ -14,6 +14,6 @@ char *create_array(unsigned int size, char c){
 	for(i = 0; i < size; i++){
 		ch[i] = c;
 	}
-	ch[i] = c;
+	ch[i] = '\0';
 	return(ch);
 }
